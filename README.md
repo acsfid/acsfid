@@ -11,7 +11,7 @@ B.Sc. in Computer Science, University of Science, VNU-HCM · Ho Chi Minh City, V
 - 🏆 **Best Paper Runner-Up, PRICAI 2026** (3 of 1,825 submissions)
 - 📄 4 international conference papers, 2 as first author
 - 🎓 GPA 3.85/4.00, graduation thesis scored 10/10
-- 🧑‍💻 Founder of [Long An Online Judge](https://claoj.dev), with 5,700+ registered users
+- 🧑‍💻 Founder of [CLAOJ](https://claoj.edu.vn), with 5,700+ registered users
 
 ## Publications
 
